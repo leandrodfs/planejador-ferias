@@ -1,0 +1,7 @@
+data/
+.firebase/
+.DS_Store
+firebase-debug.log
+.env
+.env.*
+*.local
